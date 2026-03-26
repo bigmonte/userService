@@ -1,0 +1,29 @@
+### CREATE USER
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{
+  "firstName": "Federico",
+  "lastName": "Bianchi",
+  "email": "federico@example.com",
+  "password": "123456",
+  "role": "USER"
+}
+
+
+### CREATE USER
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{
+  "name": "Federico",
+  "surname": "Bianchi",
+  "email": "federico.com",
+  "password": "12345",
+  "role": "USER"
+}
+### VERIFY EMAIL
+GET http://localhost:8081/users/verifyEmail?emailCheck=federico@example.com
+
+### DELETE USER
+DELETE http://localhost:8081/users/5
